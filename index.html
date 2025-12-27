@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kuitansi Cetak</title>
+    <!-- css -->
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="container--item">
+            <div class="header">
+                <h1>KUITANSI CETAK</h1>
+            </div>
+            <hr>
+            <div class="form-box">
+                <div>
+                    <label for="">Nama</label>
+                    <input id="nama" type="text" placeholder="Masukkan Nama Anda">
+                </div>
+                <div>
+                    <label for="">Barang</label>
+                    <input  id="barang" type="text" placeholder="Masukkan Nama Barang">
+                </div>
+                <div>
+                    <label for="">Harga</label>
+                    <input id="harga" type="text" placeholder="Masukkan Harga Barang">
+                </div>
+                <div class="form-item">
+                    <button id="submitButton">Masukkan</button>
+                </div>
+
+            </div>
+            <hr>
+            <div class="cart-box">
+                <div class="cart-header">
+                    <h4>Keranjang Belanja</h4>
+                </div>
+                <div class="cart-table">
+                    <table cellspacing="0">
+                        <thead>
+                            <tr>
+                            <th>ID</th>
+                            <th>Nama</th>
+                            <th>Barang</th>
+                            <th>Harga</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tableBody">
+                        <!-- <tr>
+                            <td>1</td>
+                            <td>John Doe</td>
+                            <td>Barang A</td>
+                            <td>10000</td>
+                        </tr> -->
+                    </tbody>
+                </table>
+            </div>
+            <div class="Print">
+                <button id="printButton">Cetak</button>
+            </div>
+
+    </div>
+    
+    <script src="JS/script.js"></script>
+</body>
+</html>
